@@ -11,7 +11,7 @@
 	},
 	"name": "AutoDeafen",
 	"version": "v2.0.4",
-	"developer": "Lynxdeer",
+	"developer": "tiny_nny",
 	"dependencies": { "geode.node-ids": ">=v1.22.0" },
 	"settings": {
 		"default_enabled": {
