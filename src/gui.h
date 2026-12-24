@@ -45,7 +45,7 @@ protected:
     CCLabelBMFont* clientId;
     CCLabelBMFont* clientSecret;
     void openTutorial(CCObject*) {
-        ShellExecuteA(nullptr, "open", "https://lynxdeer.com/autodeafen_setup.html", nullptr, nullptr, SW_SHOWNORMAL);
+        ShellExecuteA(nullptr, "open", "https://github.com/tiny-nny/AutoDeafen", nullptr, nullptr, SW_SHOWNORMAL);
         log::info("opened docs");
     }
     void pasteClientId(CCObject*) {
@@ -152,7 +152,7 @@ namespace gui {
                 if (btn2) {
                     log::info("opening docs");
                     openPastingSetup();
-                    ShellExecuteA(nullptr, "open", "https://lynxdeer.xyz/autodeafen_setup.html", nullptr, nullptr, SW_SHOWNORMAL);
+                    ShellExecuteA(nullptr, "open", "https://github.com/tiny-nny/AutoDeafen", nullptr, nullptr, SW_SHOWNORMAL);
                     log::info("opened docs");
                 }
             }
