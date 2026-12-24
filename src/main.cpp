@@ -159,15 +159,9 @@ class $modify(MyPauseLayer, PauseLayer) {
 	}
 	void customSetup() {
         PauseLayer::customSetup();
-        auto menu = this->getChildByID("right-button-menu");
-        if (!menu) {
-            log::warn("AutoDeafen: pause layer right-button-menu was not found; skipping button creation");
-            return;
-        }
-
         auto sprite = CCSprite::createWithSpriteFrameName("GJ_musicOffBtn_001.png");
         if (!sprite) {
-            log::warn("AutoDeafen: pause button sprite was not found; skipping button creation");
+            log::warn("AutoDeafen: pause button sprite was not found");
             return;
         }
 
@@ -176,6 +170,18 @@ class $modify(MyPauseLayer, PauseLayer) {
             log::warn("AutoDeafen: failed to create pause button");
             return;
         }
+
+        // Use an independent menu rather than relying on an internal pause-layer ID.
+        auto menu = CCMenu::create();
+        if (!menu) {
+            log::warn("AutoDeafen: failed to create pause button menu");
+            return;
+        }
+        menu->addChild(btn);
+        auto winSize = CCDirector::sharedDirector()->getWinSize();
+        menu->setPosition(ccp(winSize.width - 34.f, winSize.height * 0.5f));
+        btn->setScale(0.85f);
+        this->addChild(menu, 100);
         // auto btn = CCMenuItemExt::createSpriteExtra(
         //     sprite,
         //     [this](CCMenuItemSpriteExtra* btn) {
