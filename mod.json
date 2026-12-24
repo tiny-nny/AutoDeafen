@@ -1,17 +1,17 @@
 {
-	"geode": "5.3.0",
+	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2081"
+		"win": "2.2091"
 	},
-	"id": "lynxdeer.autodeafen",
+	"id": "tinynny.autodeafen",
 	"description": "Makes your loud friends shut up when it counts.",
 	"tags": ["enhancement", "utility"],
 	"links": {
-		"source": "https://github.com/Lynxdeer/AutoDeafen"
+		"source": "https://github.com/tiny-nny/AutoDeafen"
 	},
 	"name": "AutoDeafen",
-	"version": "v2.0.3",
-	"developer": "Lynxdeer",
+	"version": "v2.0.4",
+	"developer": "tiny_nny",
 	"dependencies": { "geode.node-ids": ">=v1.22.0" },
 	"settings": {
 		"default_enabled": {

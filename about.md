@@ -11,7 +11,7 @@ Configurable <cg>per-level</c> in the <co>pause menu</c> (disabled by default).
 
 <co>Side note</c>: If you want to disable the deafen sound, go to <cj>Discord Settings</c> > <cj>Voice</c> & <cj>Video</c> > <cj>Sounds</c> > <cj>Deafen</c>
 
-If you find any issues or want to give a suggestion/feedback, feel free to DM <cj>@lynxdeer</c> on discord!
+If you find any issues or want to give a suggestion/feedback, feel free to DM <cj>@tiny_nny</c> on discord!
 
 Before messaging me, Check:
 * Is your mod up to date? (I will not give support for outdated versions)

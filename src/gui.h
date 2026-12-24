@@ -45,7 +45,7 @@ protected:
     CCLabelBMFont* clientId;
     CCLabelBMFont* clientSecret;
     void openTutorial(CCObject*) {
-        ShellExecuteA(nullptr, "open", "https://lynxdeer.com/autodeafen_setup.html", nullptr, nullptr, SW_SHOWNORMAL);
+        ShellExecuteA(nullptr, "open", "https://github.com/tiny-nny/AutoDeafen", nullptr, nullptr, SW_SHOWNORMAL);
         log::info("opened docs");
     }
     void pasteClientId(CCObject*) {
@@ -152,7 +152,7 @@ namespace gui {
                 if (btn2) {
                     log::info("opening docs");
                     openPastingSetup();
-                    ShellExecuteA(nullptr, "open", "https://lynxdeer.xyz/autodeafen_setup.html", nullptr, nullptr, SW_SHOWNORMAL);
+                    ShellExecuteA(nullptr, "open", "https://github.com/tiny-nny/AutoDeafen", nullptr, nullptr, SW_SHOWNORMAL);
                     log::info("opened docs");
                 }
             }
@@ -231,10 +231,9 @@ class ConfigLayer : public geode::Popup {
                 enabledButton->setClickable(true);
                 enabledButton->toggle(DEAFEN_ENABLED);
 
-                percentageInput = TextInput::create(100.f, "%");
+                percentageInput = TextInput::create(80.f, "%");
 
                 percentageInput->setCommonFilter(geode::CommonFilter::Float);
-                percentageInput->setWidth(80);
                 percentageInput->setPosition(enabledButton->getPosition() + ccp(0, -40));
                 percentageInput->setScale(0.85f);
                 percentageInput->setMaxCharCount(7);
